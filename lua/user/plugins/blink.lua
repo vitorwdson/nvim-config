@@ -16,17 +16,6 @@ return {
     "saghen/blink.cmp",
     -- dependencies = { 'rafamadriz/friendly-snippets' },
     dependencies = {
-      -- "fang2hou/blink-copilot",
-      {
-        "supermaven-inc/supermaven-nvim",
-        opts = {
-          disable_inline_completion = true, -- disables inline completion for use with cmp
-          disable_keymaps = true, -- disables built in keymaps for more manual control
-        },
-      },
-      {
-        "huijiro/blink-cmp-supermaven",
-      },
     },
     version = "1.*",
 
@@ -64,8 +53,6 @@ return {
           "path",
           "snippets",
           "buffer",
-          -- "copilot",
-          "supermaven",
         },
         providers = {
           -- copilot = {
@@ -75,11 +62,6 @@ return {
           --   async = true,
           --   opts = {},
           -- },
-          supermaven = {
-            name = "supermaven",
-            module = "blink-cmp-supermaven",
-            async = true,
-          },
         },
       },
 
