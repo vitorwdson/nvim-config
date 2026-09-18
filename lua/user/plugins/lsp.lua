@@ -34,6 +34,7 @@ return {
       vim.lsp.enable("taplo")
       vim.lsp.enable("templ")
       vim.lsp.enable("ts_ls")
+      vim.lsp.enable("zls")
 
       vim.api.nvim_create_autocmd("LspAttach", {
         group = vim.api.nvim_create_augroup("kickstart-lsp-attach", { clear = true }),
