@@ -7,7 +7,7 @@ local sql_formatter_cmd = {
   vim.fn.stdpath("config") .. "/sql-formatter.json",
 }
 
-if not vim.fn.executable("sql-formatter") then
+if vim.fn.executable("sql-formatter") == 0 then
   local mason_bin_folder = vim.fn.stdpath("data") .. "/mason/bin"
   sql_formatter_cmd[1] = mason_bin_folder .. "/sql-formatter"
 end

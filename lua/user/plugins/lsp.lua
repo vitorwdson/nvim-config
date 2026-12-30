@@ -6,6 +6,18 @@ return {
       { "j-hui/fidget.nvim", opts = {} },
     },
     config = function()
+      -- Neovim disables dynamic file watching on Linux by default
+      vim.lsp.config("*", {
+        capabilities = {
+          workspace = {
+            didChangeWatchedFiles = {
+              dynamicRegistration = true,
+              relativePatternSupport = true,
+            },
+          },
+        },
+      })
+
       vim.lsp.enable("biome")
       vim.lsp.enable("cssls")
       vim.lsp.enable("emmet_language_server")
