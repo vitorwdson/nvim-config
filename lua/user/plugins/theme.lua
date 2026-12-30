@@ -65,11 +65,10 @@ return {
         default_integrations = true,
         auto_integrations = false,
         integrations = {
-          cmp = true,
+          blink_cmp = true,
           gitsigns = true,
           treesitter = true,
           treesitter_context = true,
-          mason = true,
           telescope = true,
           harpoon = true,
           indent_blankline = {
@@ -126,7 +125,7 @@ return {
       lualine.setup({
         options = {
           icons_enabled = true,
-          theme = "catppuccin",
+          theme = "catppuccin-nvim",
           component_separators = { left = "", right = "" },
           section_separators = { left = "", right = "" },
           global_status = true,
